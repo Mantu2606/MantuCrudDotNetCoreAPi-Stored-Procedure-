@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "NHjGIr46shghvb2FmDTuIwFh5QXKa01ZNkbBsR/E5EQ=",
+  "Source": "MantuAPi",
+  "BasePath": "_content/MantuAPi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
